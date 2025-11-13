@@ -1,0 +1,52 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  text-align: center;
+}
+
+#countries {
+  background-color: antiquewhite;
+  width: 450px;
+  margin: 20px auto;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: teal;
+  font-family: 'Times New Roman', serif;
+}
+
+.city {
+  margin: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  color: white;
+}
+
+.city1 { background-color: purple; }
+.city2 { background-color: red; }
+.city3 { background-color: burlywood; color: black; }
+.city4 { background-color: aqua; color: black; }
+
+button {
+  margin: 5px;
+  padding: 8px 14px;
+  background-color: teal;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: darkcyan;
+}
+
+.math-section {
+  margin-top: 20px;
+  background-color: #eaf6f6;
+  padding: 10px;
+  border-radius: 5px;
+}
